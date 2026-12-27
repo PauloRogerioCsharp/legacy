@@ -1,0 +1,12 @@
+# Fontes do VB6: Windows-1252 com CRLF. "-text" guarda os bytes como estão, sem trocar a quebra de linha.
+*.vbp -text diff
+*.vbg -text diff
+*.bas -text diff
+*.cls -text diff
+*.frm -text diff
+*.ctl -text diff
+*.frx binary
+
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
