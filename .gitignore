@@ -1,0 +1,14 @@
+# Banco local, criado na primeira execução
+dados/
+*.mdb
+*.ldb
+*.tmp
+
+# Saída da compilação e dos testes
+*.exe
+*.log
+testes/resultado.txt
+
+# Estado do ambiente do VB6
+*.vbw
+*.scc
